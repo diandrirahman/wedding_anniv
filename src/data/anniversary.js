@@ -4,7 +4,7 @@ export const anniversaryData = {
     artist: 'The_Mountain',
     src: '/audio/bridal-piano.mp3',
     sourceUrl: 'https://pixabay.com/music/modern-classical-bridal-piano-252473/',
-    volume: 0.25,
+    volume: 0.75,
   },
   couple: {
     label: 'Hari istimewa untuk',
@@ -79,23 +79,23 @@ export const anniversaryData = {
         orientation: 'landscape',
       },
       {
-        src: '/photos/family-parents-today.webp',
-        alt: 'Ayah dan Ibu berdiri berdampingan di taman kota',
-        caption: 'Tetap berjalan berdampingan',
+        src: '/photos/family-daughter-portrait.webp',
+        alt: 'Najla',
+        caption: 'Kebanggaan yang terus bertumbuh',
         orientation: 'portrait',
       },
       {
         src: '/photos/family-graduation-pair.webp',
-        alt: 'Dua anak berfoto setelah acara wisuda',
+        alt: 'Lima anggota keluarga berfoto bersama pada momen wisuda',
         caption: 'Langkah menuju masa depan',
-        orientation: 'portrait',
+        orientation: 'Potrait',
       },
     ],
   },
   gallery: [
     {
-      src: '/photos/gallery-garden.webp',
-      alt: 'Ayah dan Ibu menikmati kebun bunga bersama',
+      src: '/photos/family-parents-today.webp',
+      alt: 'Tetap berjalan berdampingan',
       tilt: '-rotate-3',
     },
     {
